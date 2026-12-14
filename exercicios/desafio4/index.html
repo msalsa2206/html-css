@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boletim Escolar</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 450px;
+            text-align: center;
+        }
+
+        th, td {
+            border: 1px solid #555;
+            padding: 3px;
+        }
+
+        th {
+            background-color: #777;
+            color: white;
+            font-weight: bold;
+        }
+
+        .area {
+            font-weight: bold;
+            width: 85px;
+        }
+
+        .disciplina {
+            text-align: left;
+            width: 125px;
+        }
+
+        .media {
+            width: 65px;
+        }
+
+        .subtitulo {
+            background-color: #777;
+            color: white;
+        }
+
+        .resultado {
+            background-color: #777;
+            color: white;
+            font-weight: bold;
+            text-align: left;
+        }
+
+        input {
+            width: 45px;
+            border: none;
+            text-align: center;
+            font-size: 14px;
+            background: transparent;
+        }
+    </style>
+</head>
+
+<body>
+
+<table>
+    <thead>
+        <tr>
+            <th rowspan="2">Área</th>
+            <th rowspan="2">Disciplinas</th>
+            <th colspan="2">Notas</th>
+            <th rowspan="2">Média</th>
+        </tr>
+        <tr>
+            <th>Nota 1</th>
+            <th>Nota 2</th>   
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr>
+            <td class="area" rowspan="4">Exatas</td>
+            <td class="disciplina">Matemática</td>
+            <td><input type="number" step="0.1" value="0.0"></td>
+            <td><input type="number" step="0.1" value="0.0"></td>
+            <td class="media">0.0</td>
+        </tr>
+
+        <tr>
+            <td class="disciplina">Física</td>
+            <td><input type="number" step="0.1" value="0.0"></td>
+            <td><input type="number" step="0.1" value="0.0"></td>
+            <td>0.0</td>
+        </tr>
+
+        <tr>
+            <td class="disciplina">Química</td>
+            <td><input type="number" step="0.1" value="0.0"></td>
+            <td><input type="number" step="0.1" value="0.0"></td>
+            <td>0.0</td>
+        </tr>
+
+        <tr>
+            <td class="disciplina">Biologia</td>
+            <td><input type="number" step="0.1" value="0.0"></td>
+            <td><input type="number" step="0.1" value="0.0"></td>
+            <td>0.0</td>
+        </tr>
+
+        <tr class="subtitulo">
+            <td colspan="4" class="resultado">Média de Exatas</td>
+            <td>0.0</td>
+        </tr>
+
+        <tr>
+            <td class="area" rowspan="2">Humanas</td>
+            <td class="disciplina">História</td>
+            <td><input type="number" step="0.1" value="0.0"></td>
+            <td><input type="number" step="0.1" value="0.0"></td>
+            <td>0.0</td>
+        </tr>
+
+        <tr>
+            <td class="disciplina">Geografia</td>
+            <td><input type="number" step="0.1" value="0.0"></td>
+            <td><input type="number" step="0.1" value="0.0"></td>
+            <td>0.0</td>
+        </tr>
+
+        <tr class="subtitulo">
+            <td colspan="4" class="resultado">Média de Humanas</td>
+            <td>0.0</td>
+        </tr>
+    </tbody>
+</table>
+
+</body>
+</html>
